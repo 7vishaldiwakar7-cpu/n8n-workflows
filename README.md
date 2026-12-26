@@ -8,3 +8,4 @@
 **How it works:** Telegram message → AI agent picks a tool → replies on Telegram
 
 **Status:** Prototype, not currently running
+<img width="915" height="552" alt="image" src="https://github.com/user-attachments/assets/222eab6f-dfdd-4099-bc15-983d6bb3ebc5" />
